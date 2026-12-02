@@ -39,14 +39,15 @@ import {
   Flame,
   ChevronRight,
   Shield,
-  Eye
+  Eye,
+  Mail
 } from "lucide-react";
 
 export default function S4HEL_Corporate_Home() {
   const trustMetrics = [
     { label: "Execution Latency", value: "< 90ms", icon: <Activity size={16} className="text-[#FF7A00] animate-pulse" /> },
     { label: "Headquarters Nexus", value: "Kalispell, MT", icon: <MapPin size={16} className="text-[#FF7A00]" /> },
-    { label: "Global Cashout Hub", value: "400+ Platforms", icon: <Globe size={16} className="text-[#FF7A00]" /> },
+    { label: "Corporate Entity", value: "US LLC & UK LTD", icon: <Building2 size={16} className="text-[#FF7A00]" /> },
     { label: "State Sales Tax", value: "0% Montana Rate", icon: <Landmark size={16} className="text-[#FF7A00]" /> },
     { label: "Clinical Skincare", value: "S4HEL Cosmeceuticals", icon: <Sparkles size={16} className="text-[#FF7A00]" /> },
   ];
@@ -55,44 +56,44 @@ export default function S4HEL_Corporate_Home() {
     {
       name: "Upwork Global Inc.",
       badge: "FREELANCER & AGENCY",
-      speed: "< 15 Mins",
-      payout: "USDT / Wire / Local Bank",
-      desc: "Direct USD withdrawal routing via S4HEL US Mercury/Relay accounts. Zero non-resident holds.",
+      speed: "Direct ACH",
+      payout: "Direct US Bank Deposit",
+      desc: "Direct USD agency deposit via US Mercury/Relay corporate accounts with zero non-resident holds.",
     },
     {
       name: "Amazon Seller Central",
       badge: "US / UK / EU STORES",
-      speed: "Daily / Bi-Weekly",
-      payout: "USD / EUR / USDT",
-      desc: "Dedicated corporate account numbers eliminating foreign currency exchange penalties.",
+      speed: "Fast Verification",
+      payout: "Instant Store Approval",
+      desc: "Dedicated Montana/Wyoming LLC corporate entity and EIN eliminating foreign seller restrictions.",
     },
     {
       name: "Stripe & Treasury",
       badge: "0% ROLLING RESERVES",
       speed: "Instant / 24 Hours",
-      payout: "Multi-Currency Sweep",
-      desc: "Verified corporate Stripe accounts with high volume ceilings and immediate daily payouts.",
+      payout: "Corporate Merchant Rail",
+      desc: "Verified corporate Stripe accounts with high volume ceilings and standard daily merchant payouts.",
     },
     {
       name: "PayPal Business US",
-      badge: "ANTI-FREEZE ROUTING",
+      badge: "ANTI-LIMITATION",
       speed: "Immediate",
-      payout: "Instant Cashout",
+      payout: "Verified Corporate Status",
       desc: "Eliminates 21-day and 180-day limitation holds with verified Montana corporate tax backing.",
     },
     {
       name: "TikTok Shop US / UK",
       badge: "CREATOR & SELLER",
       speed: "Same-Day",
-      payout: "USD / USDT",
-      desc: "Unlocks US TikTok Shop seller approval and creator affiliate commissions for non-residents.",
+      payout: "Verified Merchant Nexus",
+      desc: "Unlocks US TikTok Shop seller approval and creator affiliate commissions with legal US LLC.",
     },
     {
       name: "Deel & Remote.com",
       badge: "GLOBAL CONTRACTORS",
-      speed: "< 15 Mins",
-      payout: "ACH / Direct Wire",
-      desc: "Instant contractor salary clearing into stablecoins (USDT/USDC) or international accounts.",
+      speed: "Direct Deposit",
+      payout: "US Corporate Payroll",
+      desc: "Compliant contractor salary clearing directly into your US LLC checking or international accounts.",
     },
   ];
 
@@ -114,7 +115,7 @@ export default function S4HEL_Corporate_Home() {
           {/* Floating 3D Headquarters Pill */}
           <div className="inline-flex items-center gap-2.5 px-5 py-2 rounded-full border border-[#FF7A00]/40 bg-[#091D34]/90 backdrop-blur-xl text-[#FF7A00] text-[10px] sm:text-xs font-mono uppercase tracking-[0.25em] shadow-[0_0_35px_rgba(255,122,0,0.25)] transform hover:scale-105 transition-transform duration-300">
             <Building2 size={14} className="animate-pulse" />
-            <span>S4HEL LLC • 1001 S MAIN ST STE 500, KALISPELL, MT 59901</span>
+            <span>S4HEL LLC &amp; SARWARI TRADE LLC • 1001 S MAIN ST STE 500, KALISPELL, MT 59901</span>
           </div>
 
           {/* Main Headline with 3D Depth */}
@@ -122,7 +123,7 @@ export default function S4HEL_Corporate_Home() {
             <h1 className="text-4xl sm:text-7xl md:text-8xl lg:text-9xl font-black text-white uppercase tracking-tighter leading-[0.9] italic select-none drop-shadow-[0_10px_35px_rgba(0,0,0,0.8)]">
               GLOBAL CORPORATE, <br />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#FF7A00] via-orange-400 to-amber-300 not-italic">
-                400+ PLATFORMS CASHOUT
+                US LLC &amp; UK LTD FORMATION
               </span>
               <br />
               <span className="text-2xl sm:text-4xl md:text-5xl lg:text-6xl text-white/90 font-bold not-italic">
@@ -131,35 +132,35 @@ export default function S4HEL_Corporate_Home() {
             </h1>
 
             <p className="max-w-3xl mx-auto text-slate-300 text-sm sm:text-lg font-medium leading-relaxed pt-2">
-              Official enterprise portal of <strong className="text-white">S4HEL LLC</strong> (Kalispell, Montana). Directed by <strong className="text-white">Sahel Salem (CEO)</strong> with executive contract across the <strong className="text-[#FF7A00]">Safi Global Ecosystem</strong>. We engineer Montana 0% tax LLCs, universal cash-out gateways across 400+ platforms, and clinical-grade S4HEL Skin Serums.
+              Official enterprise portal of <strong className="text-white">S4HEL LLC</strong> and <strong className="text-white">Sarwari Trade LLC</strong> (Kalispell, Montana). Directed by <strong className="text-white">Sahel Salem (CEO)</strong> and <strong className="text-white">Nik Mohammad Sarwari (Director of Operations)</strong> within the <strong className="text-[#FF7A00]">Safi Global Ecosystem</strong>. We engineer Montana 0% tax LLCs, Wyoming &amp; Delaware entities, UK LTD company formations, and clinical-grade S4HEL Skin Serums.
             </p>
           </div>
 
           {/* 3D Action Buttons */}
           <div className="flex flex-col sm:flex-row justify-center items-center gap-4 pt-4">
             <Link
-              href="/en/platforms"
+              href="/en/services"
               className="w-full sm:w-auto px-8 py-4 rounded-2xl bg-gradient-to-r from-[#FF7A00] to-orange-500 hover:from-white hover:to-white text-slate-950 font-black uppercase text-xs tracking-[0.2em] shadow-[0_10px_35px_rgba(255,122,0,0.4)] hover:shadow-[0_15px_45px_rgba(255,255,255,0.7)] transform hover:-translate-y-1 transition-all flex items-center justify-center gap-2"
             >
-              <Banknote size={16} />
-              <span>400+ Cashout Platforms</span>
+              <Building2 size={16} />
+              <span>US LLC &amp; UK LTD Services</span>
               <ArrowRight size={14} />
             </Link>
 
             <Link
-              href="/en/serums"
+              href="/en/platforms"
               className="w-full sm:w-auto px-8 py-4 rounded-2xl bg-[#091D34] border border-[#FF7A00]/40 text-slate-100 hover:text-white hover:border-[#FF7A00] font-black uppercase text-xs tracking-[0.2em] shadow-xl hover:shadow-[0_10px_30px_rgba(255,122,0,0.25)] transform hover:-translate-y-1 transition-all flex items-center justify-center gap-2"
             >
-              <Sparkles size={16} className="text-[#FF7A00]" />
-              <span>S4HEL Skin Serums</span>
+              <Globe size={16} className="text-[#FF7A00]" />
+              <span>Supported Platforms</span>
             </Link>
 
             <Link
-              href="/en/services"
+              href="/en/about#team"
               className="w-full sm:w-auto px-8 py-4 rounded-2xl bg-[#091D34] border border-white/10 hover:border-[#FF7A00] text-slate-200 hover:text-white font-black uppercase text-xs tracking-[0.2em] shadow-xl transform hover:-translate-y-1 transition-all flex items-center justify-center gap-2"
             >
-              <Building2 size={16} />
-              <span>Corporate Services</span>
+              <ShieldCheck size={16} />
+              <span>Executive Team</span>
             </Link>
           </div>
 
@@ -315,18 +316,18 @@ export default function S4HEL_Corporate_Home() {
           </div>
         </section>
 
-        {/* 4. 400+ CASHOUT PLATFORMS SPOTLIGHT */}
+        {/* 4. SUPPORTED PLATFORMS ENABLED BY US LLC & UK LTD */}
         <section className="space-y-10 border-t border-white/10 pt-16">
           <div className="flex flex-col md:flex-row justify-between items-start md:items-end gap-4">
             <div className="space-y-2">
               <span className="text-[#FF7A00] font-mono text-[10px] tracking-[0.3em] uppercase block">
-                UNIVERSAL LIQUIDITY NEXUS
+                GLOBAL PLATFORM INTEGRATION
               </span>
               <h2 className="text-3xl sm:text-5xl font-black text-white uppercase tracking-tight">
-                Cash Out From 400+ Global Platforms
+                Unlock 400+ Global Platforms With US LLC &amp; UK LTD
               </h2>
               <p className="text-xs sm:text-sm text-slate-300 max-w-2xl">
-                Withdraw revenues from Upwork, Amazon, Stripe, PayPal, TikTok Shop, Deel, Steam, and over 400 platforms directly into stablecoins (USDT/USDC) or your local bank in under 15 minutes.
+                With your registered Montana/Wyoming LLC or UK LTD and Federal EIN, legally operate and receive business payouts from Upwork, Amazon, Stripe, PayPal Business, TikTok Shop, Deel, and over 400 platforms with zero geographic restrictions.
               </p>
             </div>
 
@@ -334,7 +335,7 @@ export default function S4HEL_Corporate_Home() {
               href="/en/platforms"
               className="text-xs font-bold uppercase tracking-wider text-[#FF7A00] hover:text-white flex items-center gap-1.5 border-b border-[#FF7A00]/40 pb-1"
             >
-              View Complete 400+ Directory <ArrowUpRight size={14} />
+              View Supported Platforms <ArrowUpRight size={14} />
             </Link>
           </div>
 
@@ -363,16 +364,16 @@ export default function S4HEL_Corporate_Home() {
                   </p>
 
                   <div className="pt-2 text-[11px] font-mono text-slate-400">
-                    <span className="text-[#FF7A00] font-bold">Settlement:</span> {qp.payout}
+                    <span className="text-[#FF7A00] font-bold">Channel:</span> {qp.payout}
                   </div>
                 </div>
 
                 <div className="pt-3 border-t border-white/5">
                   <Link
-                    href="/en/platforms"
+                    href="/en/services"
                     className="text-xs font-bold text-[#FF7A00] hover:text-white flex items-center gap-1"
                   >
-                    Configure Cashout <ArrowRight size={12} />
+                    Form Your Entity <ArrowRight size={12} />
                   </Link>
                 </div>
               </div>
@@ -383,70 +384,128 @@ export default function S4HEL_Corporate_Home() {
         {/* IN-FEED SPONSORED PARTNER BREAK (ELEGANT & NON-INTRUSIVE) */}
         <AdSenseInFeed label="Sponsored Partner" />
 
-        {/* 5. EXECUTIVE LEADERSHIP (SAHEL SALEM - SAFI ECOSYSTEM CONTRACTED CEO) */}
-        <section className="space-y-10 border-t border-white/10 pt-16">
+        {/* 5. EXECUTIVE LEADERSHIP TEAM (SAHEL SALEM & NIK MOHAMMAD SARWARI) */}
+        <section id="team" className="space-y-10 border-t border-white/10 pt-16 scroll-mt-28">
           <div className="text-center max-w-3xl mx-auto space-y-3">
             <span className="text-[#FF7A00] font-mono text-[10px] tracking-[0.3em] uppercase block">
-              OFFICIAL EXECUTIVE LEADERSHIP
+              OFFICIAL EXECUTIVE LEADERSHIP &amp; MANAGEMENT TEAM
             </span>
             <h2 className="text-3xl sm:text-5xl font-black text-white uppercase tracking-tight">
-              Founder &amp; Chief Executive Officer
+              Executive Leadership
             </h2>
             <p className="text-xs sm:text-sm text-slate-300">
-              Operating under official executive contract within the Safi Global Ecosystem.
+              Leading S4HEL LLC and Sarwari Trade LLC from Kalispell, Montana across global corporate formations and international trade.
             </p>
           </div>
 
-          {/* 3D Dossier Card */}
-          <div className="max-w-4xl mx-auto p-8 sm:p-12 rounded-3xl bg-[#091D34] border-2 border-[#FF7A00]/40 shadow-[0_20px_60px_rgba(255,122,0,0.2)] flex flex-col md:flex-row items-center md:items-start gap-8 relative overflow-hidden">
-            
-            {/* Sahel Photo with 3D Holographic Pedestal */}
-            <div className="w-44 h-44 sm:w-56 sm:h-56 rounded-3xl overflow-hidden border-2 border-[#FF7A00] shrink-0 bg-[#07192F] shadow-2xl relative group">
-              <img
-                src="/sahel.jpeg"
-                alt="Sahel Salem"
-                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-50" />
-              <div className="absolute bottom-2 left-2 right-2 px-2 py-1 rounded-xl bg-slate-950/80 backdrop-blur-md text-center text-[9px] font-mono text-[#FF7A00] font-bold">
-                VERIFIED CEO
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-6xl mx-auto">
+            {/* Sahel Salem Card */}
+            <div className="p-8 sm:p-10 rounded-3xl bg-[#091D34] border-2 border-[#FF7A00]/40 shadow-[0_20px_60px_rgba(255,122,0,0.2)] flex flex-col justify-between relative overflow-hidden group">
+              <div className="space-y-6">
+                <div className="flex flex-col sm:flex-row items-center sm:items-start gap-6 pb-6 border-b border-white/10">
+                  <div className="w-36 h-36 sm:w-40 sm:h-40 rounded-2xl overflow-hidden border-2 border-[#FF7A00] shrink-0 bg-[#07192F] shadow-xl relative">
+                    <img
+                      src="/sahel.jpeg"
+                      alt="Sahel Salem"
+                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    />
+                    <div className="absolute bottom-1.5 left-1.5 right-1.5 px-2 py-0.5 rounded-lg bg-slate-950/85 text-center text-[9px] font-mono text-[#FF7A00] font-bold">
+                      VERIFIED CEO
+                    </div>
+                  </div>
+
+                  <div className="text-center sm:text-left space-y-2 flex-grow">
+                    <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#FF7A00]/15 border border-[#FF7A00]/40 text-[#FF7A00] text-[9px] font-mono uppercase tracking-wider font-bold">
+                      <FileCheck2 size={11} /> SAFI ECOSYSTEM &bull; CEO
+                    </div>
+                    <h3 className="text-2xl sm:text-3xl font-black text-white uppercase tracking-tight">
+                      Sahel Salem{" "}
+                      <span className="text-base text-slate-400 font-normal font-sans not-italic block sm:inline">
+                        (ساحل سالم)
+                      </span>
+                    </h3>
+                    <div className="text-xs font-bold text-[#FF7A00] uppercase tracking-wider">
+                      Founder &amp; Chief Executive Officer (CEO)
+                    </div>
+                    <div className="text-[11px] text-slate-400 font-mono">
+                      S4HEL LLC • Montana Registered Officer
+                    </div>
+                  </div>
+                </div>
+
+                <p className="text-xs sm:text-sm text-slate-300 leading-relaxed text-justify">
+                  <strong className="text-white">Sahel Salem</strong> holds the official executive contract within the <strong className="text-[#FF7A00]">Safi Global Ecosystem</strong> as Chief Executive Officer (CEO). He orchestrates cross-border European SEPA/IBAN integrations, direct US banking arrangements (Mercury, Relay), and statutory corporate governance from S4HEL LLC&apos;s headquarters in Kalispell, Montana. Under his direction, the firm engineers Montana 0% sales tax LLCs and manufactures S4HEL Clinical Skin Serums.
+                </p>
+              </div>
+
+              <div className="pt-5 mt-6 text-xs font-mono border-t border-white/10 space-y-2">
+                <div className="flex flex-wrap items-center gap-3 text-slate-300">
+                  <a href="mailto:sahel@s4hel.com" className="text-[#FF7A00] hover:underline font-bold flex items-center gap-1">
+                    <Mail size={12} /> sahel@s4hel.com
+                  </a>
+                  <span>•</span>
+                  <a href="https://wa.me/93700582033" target="_blank" rel="noopener noreferrer" className="text-emerald-400 hover:underline">
+                    WhatsApp: +93 70 058 2033
+                  </a>
+                </div>
+                <div className="text-[11px] text-slate-400">
+                  Office: +1 406 316 0317 • 1001 S Main St Ste 500, Kalispell, MT 59901
+                </div>
               </div>
             </div>
 
-            <div className="text-center md:text-left space-y-3.5 flex-grow">
-              
-              {/* Official Contract Badge */}
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#FF7A00]/15 border border-[#FF7A00]/40 text-[#FF7A00] text-[10px] font-mono uppercase tracking-wider font-bold">
-                <FileCheck2 size={13} /> SAFI ECOSYSTEM EXECUTIVE CONTRACT &bull; CEO
+            {/* Nik Mohammad Sarwari Card */}
+            <div id="sarwari" className="p-8 sm:p-10 rounded-3xl bg-[#091D34] border-2 border-emerald-500/40 shadow-[0_20px_60px_rgba(16,185,129,0.15)] flex flex-col justify-between relative overflow-hidden group scroll-mt-28">
+              <div className="space-y-6">
+                <div className="flex flex-col sm:flex-row items-center sm:items-start gap-6 pb-6 border-b border-white/10">
+                  <div className="w-36 h-36 sm:w-40 sm:h-40 rounded-2xl overflow-hidden border-2 border-emerald-400 shrink-0 bg-[#07192F] shadow-xl relative">
+                    <img
+                      src="/nik-sarwari.jpg"
+                      alt="Nik Mohammad Sarwari"
+                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    />
+                    <div className="absolute bottom-1.5 left-1.5 right-1.5 px-2 py-0.5 rounded-lg bg-slate-950/85 text-center text-[9px] font-mono text-emerald-400 font-bold">
+                      VERIFIED DIRECTOR
+                    </div>
+                  </div>
+
+                  <div className="text-center sm:text-left space-y-2 flex-grow">
+                    <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-500/15 border border-emerald-400/40 text-emerald-300 text-[9px] font-mono uppercase tracking-wider font-bold">
+                      <ShieldCheck size={11} /> SARWARI TRADE LLC &bull; OPERATIONS DIRECTOR
+                    </div>
+                    <h3 className="text-2xl sm:text-3xl font-black text-white uppercase tracking-tight">
+                      NIK MOHAMMAD SARWARI{" "}
+                      <span className="text-base text-slate-400 font-normal font-sans not-italic block sm:inline">
+                        (نیک محمد سروری)
+                      </span>
+                    </h3>
+                    <div className="text-xs font-bold text-emerald-400 uppercase tracking-wider">
+                      Managing Partner &amp; Director of Corporate Operations
+                    </div>
+                    <div className="text-[11px] text-slate-300 font-mono">
+                      Company: <strong className="text-white">Sarwari Trade LLC</strong> (Limited liability company - LLC)
+                    </div>
+                  </div>
+                </div>
+
+                <p className="text-xs sm:text-sm text-slate-300 leading-relaxed text-justify">
+                  <strong className="text-white">Nik Mohammad Sarwari</strong> serves as the Managing Partner and Director of Corporate Operations at <strong className="text-emerald-400">Sarwari Trade LLC</strong> in strategic partnership with S4HEL LLC. Operating from the Kalispell, Montana corporate headquarters, Nik oversees US LLC filings (Montana, Wyoming, Delaware), UK LTD company registration, FinCEN BOI compliance filings, corporate registered agent liaison, and international trade operations.
+                </p>
               </div>
 
-              <h3 className="text-3xl sm:text-4xl font-black text-white uppercase tracking-tight">
-                Sahel Salem{" "}
-                <span className="text-xl text-slate-400 font-normal font-sans not-italic">
-                  (ساحل سالم)
-                </span>
-              </h3>
-
-              <div className="text-xs font-bold text-white uppercase tracking-widest text-[#FF7A00]">
-                Founder &amp; Chief Executive Officer (CEO) &bull; S4HEL LLC
-              </div>
-
-              <p className="text-xs sm:text-sm text-slate-300 leading-relaxed pt-1 text-justify">
-                <strong className="text-white">Sahel Salem</strong> holds the official executive contract within the <strong className="text-[#FF7A00]">Safi Global Ecosystem</strong> as Chief Executive Officer (CEO). He orchestrates cross-border European SEPA/IBAN integrations, direct US banking arrangements (Mercury, Relay), and statutory corporate governance from S4HEL LLC&apos;s headquarters in Kalispell, Montana. Under his leadership, the group operates universal cash-out pipelines across 400+ platforms worldwide and manufactures S4HEL Clinical Skin Serums.
-              </p>
-
-              {/* Direct Verification Contacts */}
-              <div className="pt-3 text-xs font-mono flex flex-wrap items-center justify-center md:justify-start gap-4 border-t border-white/10">
-                <span className="text-[#FF7A00] font-bold">sahel@s4hel.com</span>
-                <span className="text-slate-500">•</span>
-                <a href="https://wa.me/93700582033" target="_blank" rel="noopener noreferrer" className="text-emerald-400 hover:text-white transition-colors">
-                  WhatsApp: +93 70 058 2033
-                </a>
-                <span className="text-slate-500">•</span>
-                <span className="text-slate-300">+1 406 316 0317</span>
+              <div className="pt-5 mt-6 text-xs font-mono border-t border-white/10 space-y-2">
+                <div className="flex flex-wrap items-center gap-3 text-slate-300">
+                  <a href="mailto:shernoor437@gmail.com" className="text-emerald-400 hover:underline font-bold flex items-center gap-1">
+                    <Mail size={12} /> shernoor437@gmail.com
+                  </a>
+                  <span>•</span>
+                  <span className="text-slate-300">Entity: Limited liability company (LLC)</span>
+                </div>
+                <div className="text-[11px] text-slate-400">
+                  Address: 1001 S MAIN ST STE 500, Kalispell, MT 59901, United States of America
+                </div>
               </div>
             </div>
-
           </div>
         </section>
 
@@ -462,7 +521,7 @@ export default function S4HEL_Corporate_Home() {
                   1001 S Main St Ste 500, Kalispell, Montana
                 </h2>
                 <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-                  Montana provides zero state general sales tax, supreme statutory privacy, and an unassailable commercial reputation. S4HEL LLC maintains an active physical and registered agent nexus in Kalispell, guaranteeing prompt document scanning, FinCEN BOI filing, and Tier-1 bank verification.
+                  Montana provides zero state general sales tax, supreme statutory privacy, and an unassailable commercial reputation. S4HEL LLC and Sarwari Trade LLC maintain an active physical and registered agent nexus in Kalispell, guaranteeing prompt document scanning, FinCEN BOI filing, and Tier-1 bank verification.
                 </p>
               </div>
 

@@ -117,9 +117,9 @@ export default function S4HEL_AboutPage() {
       icon: <Landmark size={22} className="text-[#FF7A00]" />,
     },
     {
-      title: "Universal 400+ Platform Cashout",
-      desc: "Robust clearance and settlement pipelines for revenue earned on Upwork, Amazon, Stripe, PayPal, TikTok Shop, Deel, and over 400 platforms worldwide into stablecoins or local fiat.",
-      icon: <Zap size={22} className="text-[#FF7A00]" />,
+      title: "US LLC & UK LTD Corporate Formation",
+      desc: "End-to-end statutory company registration across Montana, Wyoming, Delaware, and the UK (Companies House), complete with Federal EIN, Articles of Organization, and corporate banking readiness.",
+      icon: <Building2 size={22} className="text-[#FF7A00]" />,
     },
     {
       title: "FinCEN BOI & Federal Corporate Compliance",
@@ -153,7 +153,7 @@ export default function S4HEL_AboutPage() {
           </h1>
 
           <p className="text-base sm:text-lg text-slate-300 font-medium leading-relaxed max-w-4xl mx-auto">
-            S4HEL LLC (S4hel Company) is an elite multi-faceted corporate firm headquartered in Kalispell, Montana. We empower international entrepreneurs with sovereign US LLC and UK corporate registrations, universal cash-out infrastructures across 400+ platforms worldwide, and institutional treasury solutions.
+            S4HEL LLC in partnership with Sarwari Trade LLC operates an elite corporate consultancy headquartered in Kalispell, Montana. We empower international entrepreneurs and cross-border businesses with sovereign US LLC and UK LTD company formation, corporate registered agent services, FinCEN compliance, and business banking infrastructure.
           </p>
 
           {/* Montana Official Headquarters Card */}
@@ -168,7 +168,7 @@ export default function S4HEL_AboutPage() {
                   1001 S Main St Ste 500, Kalispell, MT 59901, Montana, USA
                 </div>
                 <div className="text-[10px] text-[#FF7A00] font-mono mt-1">
-                  Active Entity: S4HEL LLC • Montana Secretary of State Registered
+                  Active Entities: S4HEL LLC &amp; Sarwari Trade LLC • Montana Registered Limited Liability Companies
                 </div>
               </div>
             </div>
@@ -181,112 +181,199 @@ export default function S4HEL_AboutPage() {
           </div>
         </section>
 
-        {/* 2. EXECUTIVE LEADERSHIP (SAHEL SALEM ONLY) */}
-        <section id="founder" className="space-y-12 scroll-mt-28">
+        {/* 2. EXECUTIVE LEADERSHIP TEAM */}
+        <section id="team" className="space-y-12 scroll-mt-28">
           <div className="text-center max-w-3xl mx-auto space-y-3">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#FF7A00]/10 text-[#FF7A00] text-[10px] font-mono uppercase tracking-widest border border-[#FF7A00]/30">
-              <Award size={12} /> CHIEF EXECUTIVE OFFICER
+              <Award size={12} /> EXECUTIVE BOARD &amp; MANAGEMENT
             </div>
             <h2 className="text-3xl sm:text-5xl font-black text-white uppercase tracking-tight">
               Executive Leadership
             </h2>
             <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
-              Guided by founder Sahel Salem, S4HEL LLC unites cross-border financial strategy, regulatory mastery, and global commercial operations.
+              Guided by chief executives Sahel Salem and Nik Mohammad Sarwari, our partnership unites US LLC &amp; UK LTD corporate formation, cross-border commercial strategy, and international trade infrastructure.
             </p>
           </div>
 
-          <div className="max-w-4xl mx-auto p-8 sm:p-12 rounded-3xl bg-[#091D34] border border-white/10 hover:border-[#FF7A00]/40 transition-all duration-300 shadow-2xl relative overflow-hidden">
-            <div className="flex flex-col md:flex-row items-center md:items-start gap-8 pb-8 border-b border-white/10">
-              <div className="w-44 h-44 sm:w-52 sm:h-52 rounded-2xl overflow-hidden border-2 border-[#FF7A00]/40 shadow-2xl shrink-0 bg-[#07192F]">
-                <img
-                  src="/sahel.jpeg"
-                  alt="Sahel Salem"
-                  className="w-full h-full object-cover"
-                />
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-6xl mx-auto">
+            {/* LEADER 1: SAHEL SALEM */}
+            <div className="p-8 sm:p-10 rounded-3xl bg-[#091D34] border border-white/10 hover:border-[#FF7A00]/40 transition-all duration-300 shadow-2xl relative overflow-hidden flex flex-col justify-between">
+              <div>
+                <div className="flex flex-col sm:flex-row items-center sm:items-start gap-6 pb-6 border-b border-white/10">
+                  <div className="w-36 h-36 sm:w-40 sm:h-40 rounded-2xl overflow-hidden border-2 border-[#FF7A00]/40 shadow-2xl shrink-0 bg-[#07192F]">
+                    <img
+                      src="/sahel.jpeg"
+                      alt="Sahel Salem - Founder & CEO"
+                      className="w-full h-full object-cover"
+                    />
+                  </div>
+
+                  <div className="text-center sm:text-left space-y-2 flex-grow">
+                    <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-amber-500/15 border border-amber-400/40 text-amber-300 text-[9px] font-mono uppercase tracking-wider font-bold">
+                      <FileCheck2 size={11} /> S4HEL LLC &bull; MONTANA REGISTERED
+                    </div>
+                    <h3 className="text-2xl sm:text-3xl font-black text-white uppercase tracking-tight">
+                      Sahel Salem
+                    </h3>
+                    <div className="text-xs font-bold uppercase tracking-wider text-[#FF7A00]">
+                      Founder &amp; Chief Executive Officer (CEO)
+                    </div>
+                    <div className="text-[11px] text-slate-300 font-mono flex items-center justify-center sm:justify-start gap-1.5">
+                      <GraduationCap size={13} className="text-[#FF7A00]" />
+                      <span>BBA in Business Administration • Global Financial Law</span>
+                    </div>
+                    <div className="text-[10px] text-slate-400 font-mono">
+                      Born: March 19, 2007 • Corporate Officer
+                    </div>
+                  </div>
+                </div>
+
+                {/* Sahel Quote */}
+                <div className="my-6 p-4 rounded-xl bg-[#07192F] border border-amber-400/30 italic text-slate-200 text-xs sm:text-sm leading-relaxed">
+                  &quot;Under our executive mandate governed by our parent holding entity, Safi International Capital Ltd, we engineer sovereign corporate entities and legally bulletproof banking infrastructures that give international founders complete dominion over their worldwide business.&quot;
+                </div>
+
+                {/* Bio */}
+                <div className="space-y-3 text-xs sm:text-sm text-slate-300 leading-relaxed text-justify">
+                  <p>
+                    <strong className="text-white">Sahel Salem</strong> is the Founder and Chief Executive Officer (CEO) of S4HEL LLC and holds the official Executive Management Contract under parent holding corporation <strong className="text-amber-400">Safi International Capital Ltd</strong>.
+                  </p>
+                  <p>
+                    Sahel specializes in cross-border corporate structure, US Tier-1 business banking integrations (Mercury, Relay), and direct European SEPA IBAN architectures through our partner banking rails at SafiPay (safipay.net).
+                  </p>
+                  <p>
+                    With deep expertise in anti-money laundering (AML) compliance, the US Corporate Transparency Act (CTA), and FinCEN Beneficial Ownership reporting, Sahel oversees regulatory governance and corporate structuring for non-resident clients worldwide.
+                  </p>
+                </div>
+
+                {/* Mandates */}
+                <div className="space-y-2.5 pt-5 mt-5 border-t border-white/10 text-xs">
+                  <h4 className="text-[11px] font-black font-mono tracking-widest text-[#FF7A00] uppercase">
+                    Core Executive Mandates:
+                  </h4>
+                  <div className="space-y-2 text-slate-300">
+                    <div className="flex items-start gap-2">
+                      <CheckCircle size={13} className="text-[#FF7A00] shrink-0 mt-0.5" />
+                      <span>CEO across the 7 platforms of the Safi Global Ecosystem</span>
+                    </div>
+                    <div className="flex items-start gap-2">
+                      <CheckCircle size={13} className="text-[#FF7A00] shrink-0 mt-0.5" />
+                      <span>Director of S4HEL Montana Corporate Headquarters &amp; Registered Office</span>
+                    </div>
+                    <div className="flex items-start gap-2">
+                      <CheckCircle size={13} className="text-[#FF7A00] shrink-0 mt-0.5" />
+                      <span>European SEPA &amp; US Tier-1 Corporate Banking Architect</span>
+                    </div>
+                    <div className="flex items-start gap-2">
+                      <CheckCircle size={13} className="text-[#FF7A00] shrink-0 mt-0.5" />
+                      <span>US LLC &amp; UK LTD Corporate Entity Structuring &amp; CTA/BOI Defense</span>
+                    </div>
+                  </div>
+                </div>
               </div>
 
-              <div className="text-center md:text-left space-y-3 flex-grow">
-                <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-500/15 border border-amber-400/40 text-amber-300 text-[10px] font-mono uppercase tracking-wider font-bold">
-                  <FileCheck2 size={13} /> OFFICIAL EXECUTIVE CONTRACT &bull; PARENT COMPANY: SAFI INTERNATIONAL CAPITAL LTD (Parent Holding Company)
-                </div>
-                <h3 className="text-3xl sm:text-4xl font-black text-white uppercase tracking-tight mt-1">
-                  Sahel Salem
-                </h3>
-                <div className="text-sm font-bold text-white/90 uppercase tracking-wider text-[#FF7A00]">
-                  Founder &amp; Chief Executive Officer (CEO)
-                </div>
-                <div className="text-xs text-slate-300 font-mono flex items-center justify-center md:justify-start gap-1.5 pt-1">
-                  <GraduationCap size={15} className="text-[#FF7A00]" />
-                  <span>BBA in Business Administration • Global Financial Law Focus</span>
-                </div>
-                <div className="text-[11px] text-slate-400 font-mono">
-                  Born: March 19, 2007 • Montana Registered Officer
+              {/* Contact Info */}
+              <div className="mt-6 pt-5 border-t border-white/10 flex flex-col gap-2 text-xs font-mono">
+                <a href="mailto:sahel@s4hel.com" className="flex items-center gap-2 text-[#FF7A00] hover:text-white transition-colors">
+                  <Mail size={13} /> sahel@s4hel.com
+                </a>
+                <a href="tel:+14063160317" className="flex items-center gap-2 text-slate-300 hover:text-[#FF7A00] transition-colors">
+                  <Phone size={13} /> +1 406 316 0317 (Montana Office)
+                </a>
+                <div className="flex items-center gap-2 text-slate-400 text-[11px]">
+                  <MapPin size={13} className="text-[#FF7A00]" /> 1001 S Main St Ste 500, Kalispell, MT 59901
                 </div>
               </div>
             </div>
 
-            {/* Sahel's Executive Quote */}
-            <div className="my-8 p-5 rounded-2xl bg-[#07192F] border border-amber-400/40 italic text-slate-200 text-sm sm:text-base leading-relaxed">
-              &quot;Under our executive mandate governed by our parent holding entity, Safi International Capital Ltd (Parent Holding Company), we engineer sovereign financial corridors, multi-currency corporate networks, and legally bulletproof banking infrastructures that give international founders complete dominion over their worldwide wealth.&quot;
-            </div>
+            {/* LEADER 2: NIK MOHAMMAD SARWARI */}
+            <div className="p-8 sm:p-10 rounded-3xl bg-[#091D34] border border-white/10 hover:border-[#FF7A00]/40 transition-all duration-300 shadow-2xl relative overflow-hidden flex flex-col justify-between">
+              <div>
+                <div className="flex flex-col sm:flex-row items-center sm:items-start gap-6 pb-6 border-b border-white/10">
+                  <div className="w-36 h-36 sm:w-40 sm:h-40 rounded-2xl overflow-hidden border-2 border-[#FF7A00]/40 shadow-2xl shrink-0 bg-[#07192F]">
+                    <img
+                      src="/nik-sarwari.jpg"
+                      alt="NIK MOHAMMAD SARWARI - Managing Partner & Director of Corporate Operations"
+                      className="w-full h-full object-cover"
+                    />
+                  </div>
 
-            {/* Detailed Bio */}
-            <div className="space-y-4 text-sm text-slate-300 leading-relaxed text-justify">
-              <p>
-                <strong className="text-white">Sahel Salem</strong> is the Founder and Chief Executive Officer (CEO) of S4HEL LLC and holds the official <strong className="text-amber-400">Executive Management Contract under our parent holding corporation, Safi International Capital Ltd (Parent Holding Company)</strong>. Under his direction, the parent company oversees our interconnected multi-national conglomerate uniting institutional capital, digital banking (SafiPay), digital education (Safi Academy), telecommunications (Safi TopUp), software (Safi Pro), artificial intelligence (Safi AI), consumer technology (Zev App), and commercial corporate engineering (S4HEL LLC).
-              </p>
-              <p>
-                Sahel&apos;s executive focus centers on direct European banking integration (dedicated SEPA Instant &amp; dedicated EUR/GBP IBAN accounts), establishing Tier-1 US corporate banking accounts with Mercury Bank and Relay Financial, and structuring compliant US corporate entities in Montana, Wyoming, and Delaware under the parent umbrella of Safi International Capital Ltd.
-              </p>
-              <p>
-                With deep expertise in anti-money laundering (AML) protocols, the US Corporate Transparency Act (CTA), and FinCEN Beneficial Ownership reporting, Sahel oversees client relationships, corporate governance, universal cashout channels across more than 400 global platforms, and our partner banking ecosystem at SafiPay.
-              </p>
-            </div>
+                  <div className="text-center sm:text-left space-y-2 flex-grow">
+                    <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-500/15 border border-emerald-400/40 text-emerald-300 text-[9px] font-mono uppercase tracking-wider font-bold">
+                      <FileCheck2 size={11} /> SARWARI TRADE LLC &bull; LIMITED LIABILITY COMPANY
+                    </div>
+                    <h3 className="text-2xl sm:text-3xl font-black text-white uppercase tracking-tight">
+                      NIK MOHAMMAD SARWARI
+                    </h3>
+                    <div className="text-xs font-bold uppercase tracking-wider text-[#FF7A00]">
+                      Managing Partner &amp; Director of Corporate Operations
+                    </div>
+                    <div className="text-[11px] text-slate-300 font-mono flex items-center justify-center sm:justify-start gap-1.5">
+                      <Briefcase size={13} className="text-[#FF7A00]" />
+                      <span>Company: Sarwari Trade LLC (Limited liability company)</span>
+                    </div>
+                    <div className="text-[10px] text-slate-400 font-mono">
+                      Contact Name: NIK MOHAMMAD SARWARI • Montana Registered Officer
+                    </div>
+                  </div>
+                </div>
 
-            {/* Core Mandates */}
-            <div className="space-y-3 pt-6 mt-6 border-t border-white/10">
-              <h4 className="text-xs font-black font-mono tracking-widest text-[#FF7A00] uppercase">
-                Executive Leadership Mandates:
-              </h4>
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
-                <div className="flex items-start gap-2">
-                  <CheckCircle size={14} className="text-[#FF7A00] shrink-0 mt-0.5" />
-                  <span>Contracted CEO across the 7 platforms of the Safi Global Ecosystem</span>
+                {/* Nik Quote */}
+                <div className="my-6 p-4 rounded-xl bg-[#07192F] border border-emerald-400/30 italic text-slate-200 text-xs sm:text-sm leading-relaxed">
+                  &quot;Through Sarwari Trade LLC, we provide global founders with seamless corporate formation, certified US registered agent representation, and direct business account gateways to trade confidently across international markets.&quot;
                 </div>
-                <div className="flex items-start gap-2">
-                  <CheckCircle size={14} className="text-[#FF7A00] shrink-0 mt-0.5" />
-                  <span>Director of S4HEL Montana Corporate Headquarters &amp; Statutory Office</span>
+
+                {/* Bio */}
+                <div className="space-y-3 text-xs sm:text-sm text-slate-300 leading-relaxed text-justify">
+                  <p>
+                    <strong className="text-white">Nik Mohammad Sarwari</strong> is the Managing Partner and Director of Corporate Operations at <strong className="text-emerald-400">Sarwari Trade LLC</strong>, a registered Limited Liability Company (LLC) based in Kalispell, Montana.
+                  </p>
+                  <p>
+                    In strategic partnership with S4HEL LLC, Nik directs our international trade consultancy, commercial LLC &amp; UK LTD client onboarding, corporate Articles of Organization filings, and Federal Tax ID (EIN) expedited issuance for global entrepreneurs.
+                  </p>
+                  <p>
+                    His operational leadership ensures that every corporate entity formed under our guidance maintains full statutory good standing, compliant registered agent coverage, and verified documentation required by international financial institutions and payment gateways.
+                  </p>
                 </div>
-                <div className="flex items-start gap-2">
-                  <CheckCircle size={14} className="text-[#FF7A00] shrink-0 mt-0.5" />
-                  <span>European SEPA &amp; US Banking Direct Integration Architect</span>
-                </div>
-                <div className="flex items-start gap-2">
-                  <CheckCircle size={14} className="text-[#FF7A00] shrink-0 mt-0.5" />
-                  <span>Universal 400+ Platform Cash-Out &amp; Clearing Network Oversight</span>
-                </div>
-                <div className="flex items-start gap-2">
-                  <CheckCircle size={14} className="text-[#FF7A00] shrink-0 mt-0.5" />
-                  <span>Universal 400+ Platform Cash-Out &amp; Clearing Network Oversight</span>
-                </div>
-                <div className="flex items-start gap-2">
-                  <CheckCircle size={14} className="text-[#FF7A00] shrink-0 mt-0.5" />
-                  <span>Institutional Multi-Currency Treasury Architecture</span>
+
+                {/* Mandates */}
+                <div className="space-y-2.5 pt-5 mt-5 border-t border-white/10 text-xs">
+                  <h4 className="text-[11px] font-black font-mono tracking-widest text-[#FF7A00] uppercase">
+                    Core Corporate Mandates:
+                  </h4>
+                  <div className="space-y-2 text-slate-300">
+                    <div className="flex items-start gap-2">
+                      <CheckCircle size={13} className="text-[#FF7A00] shrink-0 mt-0.5" />
+                      <span>Managing Partner of Sarwari Trade LLC (Limited liability company)</span>
+                    </div>
+                    <div className="flex items-start gap-2">
+                      <CheckCircle size={13} className="text-[#FF7A00] shrink-0 mt-0.5" />
+                      <span>Director of US LLC &amp; UK LTD Corporate Entity Formation</span>
+                    </div>
+                    <div className="flex items-start gap-2">
+                      <CheckCircle size={13} className="text-[#FF7A00] shrink-0 mt-0.5" />
+                      <span>Montana Statutory Office Management (1001 S Main St Ste 500, Kalispell)</span>
+                    </div>
+                    <div className="flex items-start gap-2">
+                      <CheckCircle size={13} className="text-[#FF7A00] shrink-0 mt-0.5" />
+                      <span>International Commercial Trade Advisory &amp; Payment Gateway Structuring</span>
+                    </div>
+                  </div>
                 </div>
               </div>
-            </div>
 
-            {/* Contact Sahel Desk */}
-            <div className="mt-8 pt-6 border-t border-white/10 flex flex-wrap items-center justify-between gap-4 text-xs font-mono">
-              <a href="mailto:sahel@s4hel.com" className="flex items-center gap-2 text-[#FF7A00] hover:text-white transition-colors">
-                <Mail size={14} /> sahel@s4hel.com
-              </a>
-              <a href="tel:+14063160317" className="flex items-center gap-2 text-slate-300 hover:text-[#FF7A00] transition-colors">
-                <Phone size={14} /> +1 406 316 0317 (Montana Office)
-              </a>
-              <a href="https://wa.me/93700582033" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-emerald-400 hover:text-white transition-colors">
-                <span>WhatsApp: +93 70 058 2033</span>
-              </a>
+              {/* Contact Info */}
+              <div className="mt-6 pt-5 border-t border-white/10 flex flex-col gap-2 text-xs font-mono">
+                <a href="mailto:shernoor437@gmail.com" className="flex items-center gap-2 text-[#FF7A00] hover:text-white transition-colors">
+                  <Mail size={13} /> shernoor437@gmail.com
+                </a>
+                <a href="tel:+14063160317" className="flex items-center gap-2 text-slate-300 hover:text-[#FF7A00] transition-colors">
+                  <Phone size={13} /> +1 406 316 0317 (Montana Office)
+                </a>
+                <div className="flex items-center gap-2 text-slate-400 text-[11px]">
+                  <MapPin size={13} className="text-[#FF7A00]" /> 1001 S MAIN ST STE 500, Kalispell, MT 59901, USA
+                </div>
+              </div>
             </div>
           </div>
         </section>
@@ -457,12 +544,12 @@ export default function S4HEL_AboutPage() {
                 <MapPin size={16} className="text-[#FF7A00]" /> Montana Statutory Headquarters
               </h4>
               <div className="space-y-1 p-4 rounded-xl bg-white/[0.02] border border-white/5 text-slate-300">
-                <div className="text-[#FF7A00] font-bold">S4HEL LLC (S4hel Company)</div>
+                <div className="text-[#FF7A00] font-bold">S4HEL LLC &amp; Sarwari Trade LLC</div>
                 <div>1001 S Main St Ste 500</div>
                 <div>Kalispell, MT 59901</div>
                 <div>State of Montana, USA</div>
                 <div className="text-[10px] text-slate-400 pt-2">Corporate Office: +1 406 316 0317</div>
-                <div className="text-[10px] text-slate-400">Contact: contact@s4hel.com</div>
+                <div className="text-[10px] text-slate-400">Executive Emails: contact@s4hel.com • shernoor437@gmail.com</div>
               </div>
               <Link
                 href="/en/contact"

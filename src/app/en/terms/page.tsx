@@ -83,14 +83,14 @@ S4HEL LLC manages its Google Ads campaigns and AdSense placements in strict conf
 • Duty to Seek Professional Counsel: Clients are strongly encouraged to retain certified international tax CPAs and licensed corporate attorneys in their home country and in the United States to assess cross-border tax liabilities, foreign reporting forms (such as IRS Form 5472/1120), withholding rules, and bilateral double-taxation treaties.`
     },
     {
-      id: "platforms-cashout",
-      title: "5. 400+ Platforms Universal Cashout & Settlement Rail Terms",
+      id: "platforms-compatibility",
+      title: "5. 400+ Platforms Compatibility & Corporate Integration Terms",
       icon: <Zap size={18} />,
-      content: `S4HEL LLC provides strategic corporate architecture and liquidity routing frameworks enabling international entrepreneurs to receive, manage, and liquidate operational revenues from more than 400 freelance, e-commerce, gaming, and digital creator platforms (such as Upwork, Amazon Seller Central, Stripe, PayPal, TikTok Shop, Deel, Steam, and affiliate networks):
+      content: `S4HEL LLC and Sarwari Trade LLC provide strategic corporate architecture and registered agent frameworks enabling international entrepreneurs to receive and manage operational revenues from more than 400 freelance, e-commerce, gaming, and digital creator platforms (such as Upwork, Amazon Seller Central, Stripe, PayPal, TikTok Shop, Deel, Steam, and affiliate networks):
 
-• Non-Custodial Facilitation: S4HEL LLC acts as an infrastructure facilitator. Corporate checking accounts established through partner banks (Mercury Bank, Relay Financial) and digital neobanking rails (SafiPay) are legally owned, titled, and controlled directly by the client's corporate entity. S4HEL LLC does not hold client operational funds in depository escrow or commingle balances.
+• Non-Custodial Facilitation: S4HEL LLC and Sarwari Trade LLC act as corporate formation and infrastructure facilitators. Corporate checking accounts established through partner banks (Mercury Bank, Relay Financial) and digital neobanking rails (SafiPay) are legally owned, titled, and controlled directly by the client's corporate entity. S4HEL LLC does not hold client operational funds in depository escrow or commingle balances.
 • Platform Terms Adherence: Clients warrant that all commercial products sold, freelance contracts fulfilled, software engineered, or digital media published comply in full with the terms of service, acceptable use policies, and anti-fraud criteria of each respective platform. S4HEL LLC assumes zero responsibility for platform-level account freezes, rolling reserves, or merchant suspensions resulting from policy violations or suspicious transaction velocity.
-• Settlement Liquidity & Latency: Estimated settlement windows (e.g., < 15-minute stablecoin conversions, same-day ACH, SEPA Instant) depend on underlying clearing network availability, bank holidays, and automated risk scoring.`
+• Operational Independence: Corporate entity formation and banking readiness timelines depend on state filing processing speeds, IRS EIN issuance schedules, and partner financial institution compliance underwriting.`
     },
     {
       id: "fincen-aml",
@@ -133,7 +133,7 @@ While Safi International Capital Ltd coordinates executive resource allocation a
       id: "intellectual-property",
       title: "10. Intellectual Property & Proprietary Educational Content",
       icon: <Lock size={18} />,
-      content: `All proprietary content published on s4hel.com—including corporate comparison matrices, state tax calculators, 400+ platform cashout guides, video masterclasses, graphics, and architectural workflows—is the exclusive intellectual property of S4HEL LLC and Safi International Capital Ltd, protected under US and international copyright and trademark laws.
+      content: `All proprietary content published on s4hel.com—including corporate comparison matrices, state tax calculators, 400+ platform integration guides, video masterclasses, graphics, and architectural workflows—is the exclusive intellectual property of S4HEL LLC and Safi International Capital Ltd, protected under US and international copyright and trademark laws.
 
 Clients and visitors are granted a limited, revocable, non-exclusive license to view content for personal or internal enterprise use. Republication, automated scraping, commercial reselling, or unauthorized framing of S4HEL materials is strictly prohibited without prior written authorization from our executive office.`
     },
@@ -183,12 +183,12 @@ OUR AGGREGATE LIABILITY FOR ALL CLAIMS ARISING OUT OF OR RELATING TO THESE TERMS
       icon: <FileText size={18} />,
       content: `Formal legal notices, commercial communications, and corporate inquiries must be transmitted in writing to:
 
-S4HEL LLC (S4hel Company)
-Executive Corporate Office
+S4HEL LLC & Sarwari Trade LLC
+Executive Corporate Office & Statutory Headquarters
 1001 S Main St Ste 500, Kalispell, MT 59901, Montana, USA
 Telephone: +1 406 316 0317
-Email: contact@s4hel.com / legal@s4hel.com
-Chief Executive Officer: Sahel Salem
+Executive Emails: contact@s4hel.com • shernoor437@gmail.com
+Executive Leadership: Sahel Salem (CEO) & Nik Mohammad Sarwari (Director of Operations)
 Parent Holding Corporation: Safi International Capital Ltd`
     }
   ];
@@ -236,7 +236,7 @@ Parent Holding Corporation: Safi International Capital Ltd`
           </div>
 
           <p className="text-sm sm:text-base text-slate-300 leading-relaxed max-w-4xl pt-2">
-            These statutory Terms of Service govern your commercial engagement with S4HEL LLC across US corporate formations, Montana registered agent operations, 400+ platform cashout liquidations, Google Ads interactions, and institutional banking introductions.
+            These statutory Terms of Service govern your commercial engagement with S4HEL LLC and Sarwari Trade LLC across US corporate formations, Montana registered agent operations, UK LTD formations, Google Ads interactions, and institutional banking introductions.
           </p>
         </div>
 

@@ -45,7 +45,7 @@ All informational resources, 50-state formation matrices, Operating Agreement te
       content: `In accordance with Federal Trade Commission (FTC) 16 CFR Part 255 Guidelines, international digital advertising consumer protection directives, and Google Publisher Policies, S4HEL LLC provides the following comprehensive commercial advertising disclosures:
 
 A. Commercial Monetization & Google Ads Execution
-S4HEL LLC actively finances its international outreach through Google Ads commercial campaigns and displays automated third-party advertisements served by the Google AdSense network under certified Publisher Account ID ca-pub-6551903544426492. These programmatic units generate revenue that sustains our free 50-state tax comparison matrices, corporate educational curriculums, and universal 400+ platform cashout directories.
+S4HEL LLC actively finances its international outreach through Google Ads commercial campaigns and displays automated third-party advertisements served by the Google AdSense network under certified Publisher Account ID ca-pub-6551903544426492. These programmatic units generate revenue that sustains our free 50-state tax comparison matrices, corporate educational curriculums, and global platform compatibility directories.
 
 B. Algorithmic Content Matching & Non-Endorsement
 All advertising units, banners, in-feed sponsored placements, and text links delivered through Google AdSense are generated algorithmically by Google LLC based on contextual relevance, geography, and historical browsing telemetry. THE APPEARANCE OF ANY THIRD-PARTY ADVERTISEMENT ON S4HEL.COM DOES NOT CONSTITUTE AN ENDORSEMENT, SPONSORSHIP, VERIFICATION, OR WARRANTY BY S4HEL LLC, ITS CHIEF EXECUTIVE OFFICER SAHEL SALEM, OR ITS PARENT COMPANY SAFI INTERNATIONAL CAPITAL LTD.
@@ -89,14 +89,14 @@ The federal and state tax liabilities of owning a US Limited Liability Company (
 • SafiPay Digital Bank Rails: European SEPA Instant connectivity, EUR/GBP virtual collection accounts, and cross-border settlement channels are provided through sister platform SafiPay (safipay.net) via licensed European Electronic Money Institution (EMI) authorized partners governed by European central banking authorities.`
     },
     {
-      id: "platforms-cashout-scope",
-      title: "6. 400+ Platforms Liquidity & Platform Independence Disclaimer",
+      id: "platforms-compatibility-scope",
+      title: "6. 400+ Platforms Compatibility & Independence Notice",
       icon: <Zap size={18} />,
-      content: `S4HEL LLC assists digital enterprises, global contractors, and e-commerce merchants in establishing compliant US corporate entities and banking connections to clear revenues from over 400 global platforms (including Upwork, Amazon Seller Central, Stripe, PayPal, TikTok Shop, Deel, Steam, and affiliate networks):
+      content: `S4HEL LLC and Sarwari Trade LLC assist digital enterprises, global contractors, and e-commerce merchants in establishing compliant US LLC and UK LTD corporate entities and banking connections to operate across over 400 global platforms (including Upwork, Amazon Seller Central, Stripe, PayPal, TikTok Shop, Deel, Steam, and affiliate networks):
 
 • Platform Autonomy: Each third-party platform operates under its own contractual terms of service, merchant risk evaluations, and automated anti-fraud algorithms. S4HEL LLC is an independent corporate facilitator and is NOT affiliated with, sponsored by, or endorsed by Upwork Global Inc., Amazon.com Inc., Stripe Inc., PayPal Holdings Inc., ByteDance / TikTok, or Valve Corporation.
 • Policy Compliance: S4HEL LLC does not override, circumvent, or alter third-party platform security policies. Clients are exclusively responsible for maintaining active, verified accounts that comply with platform community guidelines. Platform account suspensions, rolling reserves, or merchant holds resulting from policy breaches remain the sole responsibility of the merchant.
-• Liquidation Velocities: Advertised liquidation speeds (such as < 15-minute stablecoin conversions or same-day ACH) are dependent upon interbank settlement schedules, blockchain confirmations, and automated AML risk clearings.`
+• Operational Readiness: Formation timelines and banking readiness are subject to state filing speeds, IRS EIN issuance schedules, and partner financial institution underwriting.`
     },
     {
       id: "earnings-results",
@@ -141,7 +141,7 @@ The Safi Global Ecosystem encompasses seven discrete operational platforms: Safi
       icon: <Layers size={18} />,
       content: `All third-party brand names, company logos, service marks, and trade designations cited throughout s4hel.com—including but not limited to Upwork, Amazon, Stripe, PayPal, TikTok, Deel, Mercury, Relay Financial, Steam, Google, and Apple—are the exclusive registered trademarks of their respective corporate owners.
 
-Their display across our educational resources and platform cashout guides serves strictly nominative fair use purposes to identify compatible payout destinations and integration corridors. Nominative use does not imply any affiliation, sponsorship, endorsement, or contractual partnership between S4HEL LLC and the respective trademark owners.`
+Their display across our educational resources and platform integration guides serves strictly nominative fair use purposes to identify compatible payout destinations and integration corridors. Nominative use does not imply any affiliation, sponsorship, endorsement, or contractual partnership between S4HEL LLC and the respective trademark owners.`
     },
     {
       id: "corporate-contact-compliance",
@@ -149,12 +149,12 @@ Their display across our educational resources and platform cashout guides serve
       icon: <FileText size={18} />,
       content: `For formal compliance inquiries, statutory regulatory communications, or verification requests regarding this Compliance Disclaimer, contact our executive headquarters:
 
-S4HEL LLC (S4hel Company)
+S4HEL LLC & Sarwari Trade LLC
 Statutory Headquarters & Registered Agent Division
 1001 S Main St Ste 500, Kalispell, MT 59901, Montana, USA
 Telephone: +1 406 316 0317
-Email: contact@s4hel.com / compliance@s4hel.com
-Founder & Chief Executive Officer: Sahel Salem
+Executive Emails: contact@s4hel.com • shernoor437@gmail.com
+Executive Leadership: Sahel Salem (CEO) & Nik Mohammad Sarwari (Director of Operations)
 Parent Holding Corporation: Safi International Capital Ltd`
     }
   ];
@@ -202,7 +202,7 @@ Parent Holding Corporation: Safi International Capital Ltd`
           </div>
 
           <p className="text-sm sm:text-base text-slate-300 leading-relaxed max-w-4xl pt-2">
-            This comprehensive statutory Compliance Disclaimer sets forth mandatory legal, regulatory, banking, tax, and Google advertising disclosures governing all interactions with S4HEL LLC, our registered agent services, and 400+ platform cashout facilitation rails.
+            This comprehensive statutory Compliance Disclaimer sets forth mandatory legal, regulatory, banking, tax, and Google advertising disclosures governing all interactions with S4HEL LLC, Sarwari Trade LLC, our registered agent services, and corporate company formation solutions.
           </p>
         </div>
 

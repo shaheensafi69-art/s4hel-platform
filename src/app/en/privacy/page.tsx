@@ -51,7 +51,7 @@ Our designated Data Protection Officer (DPO) and compliance legal desk in Kalisp
       content: `S4HEL LLC actively runs commercial advertising campaigns via Google Ads (Google LLC) and hosts programmatic advertising units provided through the Google AdSense publisher network under verified Publisher Account ID ca-pub-6551903544426492. In strict compliance with Google Publisher Policies, FTC 16 CFR Part 255 Guidelines, and global digital advertising transparency directives, we provide comprehensive disclosures regarding our advertising operations:
 
 A. Google Ads Campaign Telemetry & Remarketing Tags
-When we run Google Ads campaigns to promote our Montana LLC formation services, UK LTD setups, and 400+ platform cashout solutions, we utilize Google Ads conversion tracking pixels, remarketing tags, and Google Analytics 4 (GA4) measurement protocols. These technologies collect pseudonymous identifiers, click-through timestamps, referring ad copy IDs, and post-click interaction flows to measure marketing effectiveness and optimize return on advertising spend (ROAS).
+When we run Google Ads campaigns to promote our Montana LLC formation services, UK LTD setups, and global corporate entity solutions, we utilize Google Ads conversion tracking pixels, remarketing tags, and Google Analytics 4 (GA4) measurement protocols. These technologies collect pseudonymous identifiers, click-through timestamps, referring ad copy IDs, and post-click interaction flows to measure marketing effectiveness and optimize return on advertising spend (ROAS).
 
 B. DoubleClick DART Cookies & Interest-Based Advertising
 Third-party vendors, including Google, utilize cookies (such as the DoubleClick DART cookie) to serve advertisements based on your prior visits to s4hel.com and other destinations across the Internet. Google's use of advertising cookies enables it and its certified partner network to serve targeted advertisements based on your browsing history, contextual page relevancy, and algorithmic topic affinities.
@@ -86,7 +86,7 @@ Proposed legal company names, state of formation (Montana, Wyoming, Delaware), p
 Form SS-4 application disclosures, non-resident foreign status certifications (Form W-8BEN / W-8BEN-E), Individual Taxpayer Identification Number (ITIN) application parameters, and IRS correspondence tracking records.
 
 4. Banking & Settlement Rail Parameters:
-Corporate checking account application disclosures submitted to partner banks (Mercury Bank, Relay Financial, SafiPay Digital Bank), external receiving wallet addresses (for stablecoin USDT/USDC conversions), international SEPA/SWIFT routing instructions, and platform cashout verification tokens.
+Corporate checking account application disclosures submitted to partner banks (Mercury Bank, Relay Financial, SafiPay Digital Bank), external receiving wallet addresses (for stablecoin USDT/USDC conversions), international SEPA/SWIFT routing instructions, and business banking verification tokens.
 
 5. Technical & Behavioral Log Data:
 Internet Protocol (IP) addresses, browser family and build, client operating system, Internet Service Provider (ISP), referring URLs, timestamp sequences, page view latencies, and device hardware signatures collected automatically through server logs and Google Analytics 4.`
@@ -97,7 +97,7 @@ Internet Protocol (IP) addresses, browser family and build, client operating sys
       icon: <Scale size={18} />,
       content: `For individuals located within the European Economic Area (EEA), the United Kingdom, or Switzerland, all processing operations conducted by S4HEL LLC are strictly anchored to explicit lawful bases under Article 6 of the General Data Protection Regulation (GDPR):
 
-• Contractual Necessity (Article 6(1)(b)): Processing required to prepare and file your Montana LLC Articles of Organization, draft your Operating Agreement, apply for your Federal EIN with the IRS, or execute 400+ platform cashout instructions.
+• Contractual Necessity (Article 6(1)(b)): Processing required to prepare and file your Montana LLC Articles of Organization, draft your Operating Agreement, apply for your Federal EIN with the IRS, or provide corporate statutory representation.
 • Legal & Statutory Obligation (Article 6(1)(c)): Fulfillment of mandatory compliance frameworks under US federal law, including FinCEN Beneficial Ownership Information (BOI) filings, IRS Form 5472/1120 information reporting, Bank Secrecy Act (BSA) rules, anti-money laundering (AML) verifications, and OFAC sanctions screenings.
 • Legitimate Commercial Interests (Article 6(1)(f)): Detecting and mitigating fraudulent corporate applications, defending against invalid advertising click rings, maintaining network cybersecurity, and delivering relevant commercial updates to corporate clients.
 • Explicit Consent (Article 6(1)(a)): Where you have explicitly opted into analytical tracking cookies, newsletter briefings, or targeted marketing communications. You retain the right to withdraw consent at any time without retroactive prejudice.`
@@ -112,7 +112,7 @@ Internet Protocol (IP) addresses, browser family and build, client operating sys
 • IRS Federal Tax Registrations: Preparing and transmitting Form SS-4 to secure valid Employer Identification Numbers (EINs) for domestic and foreign-owned entities.
 • FinCEN Beneficial Ownership Reporting: Securely compiling and submitting initial, updated, and corrected BOI reports to the Financial Crimes Enforcement Network.
 • Tier-1 Banking Facilitation: Underwriting corporate account introductions with US depository partners (Mercury Bank, Relay Financial) and European EMI partners (SafiPay Digital Bank).
-• 400+ Platforms Settlement Execution: Configuring compliant payment reception nodes for Upwork, Amazon Seller Central, Stripe, PayPal, TikTok Shop, Deel, Steam, and affiliate networks.
+• 400+ Platforms Integration Architecture: Configuring compliant corporate entities and banking details for Upwork, Amazon Seller Central, Stripe, PayPal, TikTok Shop, Deel, Steam, and global commerce networks.
 • Regulatory Service of Process: Fulfilling statutory Registered Agent duties in Kalispell, Montana, including receiving, scanning, and securely transmitting official legal notices and state compliance alerts.
 • Advertising Performance & Fraud Prevention: Monitoring Google Ads campaigns, mitigating invalid click patterns, and ensuring full compliance with Google Publisher Policies.`
     },
@@ -193,7 +193,7 @@ To exercise any of these statutory rights, transmit an official request to our M
       id: "children-privacy",
       title: "11. Children's Online Privacy Protection Act (COPPA)",
       icon: <AlertCircle size={18} />,
-      content: `The services, educational curriculums, and platform cashout frameworks provided by S4HEL LLC are exclusively designed for legal adults, entrepreneurs, and corporate enterprises possessing full legal capacity to enter into binding commercial contracts. 
+      content: `The services, educational curriculums, and corporate formation frameworks provided by S4HEL LLC and Sarwari Trade LLC are exclusively designed for legal adults, entrepreneurs, and corporate enterprises possessing full legal capacity to enter into binding commercial contracts. 
 
 We do not knowingly solicit, collect, or process personal data from individuals under eighteen (18) years of age. If our Montana compliance desk discovers that an entity application or account has been submitted by a minor, all associated records and pending submissions will be immediately terminated and securely purged from our active databases in accordance with COPPA directives.`
     },
@@ -211,12 +211,12 @@ Whenever material modifications are executed, we will update the "Last Updated" 
       icon: <FileText size={18} />,
       content: `For formal inquiries regarding this Privacy Policy, statutory data rights requests, or regulatory communications from state and federal agencies, contact our executive compliance desk:
 
-S4HEL LLC (S4hel Company)
+S4HEL LLC & Sarwari Trade LLC
 Corporate Compliance & Privacy Division
 1001 S Main St Ste 500, Kalispell, MT 59901, Montana, USA
 Executive Telephone: +1 406 316 0317
-Official Email: contact@s4hel.com / privacy@s4hel.com
-Chief Executive Officer: Sahel Salem
+Official Emails: contact@s4hel.com • shernoor437@gmail.com
+Executive Leadership: Sahel Salem (CEO) & Nik Mohammad Sarwari (Director of Operations)
 Parent Corporation: Safi International Capital Ltd`
     }
   ];

@@ -201,7 +201,7 @@ export default function LLCvsCorporationDeepDiveMasterclass() {
             <ShieldAlert size={16} /> Statutory Entity Breakdown Warning Matrix
           </h4>
           <p className="text-xs md:text-[13px] text-[#8892B0] italic leading-relaxed opacity-90">
-            Deploying an incorrect entity infrastructure profile without mapping your specific tax nexus constraints results in systemic corporate failure. Corporations that fail to execute annual franchise assemblies or LLCs that neglect statutory state reporting windows face absolute corporate veil pierces. This removes your operational protection armor, triggers permanent system account blocks across payment routers, freezes liquid cash cash lines within banking pipelines, and exposes founders to direct personal asset enforcement loops worldwide.
+            Deploying an incorrect entity infrastructure profile without mapping your specific tax nexus constraints results in systemic corporate failure. Corporations that fail to execute annual franchise assemblies or LLCs that neglect statutory state reporting windows face absolute corporate veil pierces. This removes your operational protection armor, triggers permanent system account blocks across payment routers, freezes liquid credit lines within banking pipelines, and exposes founders to direct personal asset enforcement loops worldwide.
           </p>
         </section>
 

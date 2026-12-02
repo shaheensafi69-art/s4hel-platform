@@ -77,11 +77,11 @@ export default function S4HEL_PlatformsDirectoryPage() {
     { name: "Lazada Group", cat: "ecommerce", speed: "Weekly", method: "USD / USDT", highlight: "Alibaba Cross-Border Settlement" },
     { name: "Mercado Libre", cat: "ecommerce", speed: "Daily", method: "USD / Local", highlight: "Latin American Merchant Sweep" },
     { name: "Allegro Poland", cat: "ecommerce", speed: "2-3 Days", method: "PLN / EUR", highlight: "Eastern European Commerce Nexus" },
-    { name: "Poshmark & Mercari", cat: "ecommerce", speed: "Instant", method: "Direct ACH", highlight: "US Reseller Direct Cashout" },
+    { name: "Poshmark & Mercari", cat: "ecommerce", speed: "Instant", method: "Direct ACH", highlight: "US Reseller Merchant Settlement" },
 
     // Payment Gateways & Merchant Processors
     { name: "Stripe & Stripe Treasury", cat: "payments", speed: "Instant / 24h", method: "Multi-Currency", highlight: "High-Limit Accounts, 0% Rolling Holds" },
-    { name: "PayPal Business US", cat: "payments", speed: "Instant Sweep", method: "Instant Cashout", highlight: "21 & 180-Day Limitation Unfreezing" },
+    { name: "PayPal Business US", cat: "payments", speed: "Instant", method: "Corporate ACH", highlight: "Verified US LLC Merchant Integration" },
     { name: "Square Merchant", cat: "payments", speed: "Next Business Day", method: "USD ACH", highlight: "Point-of-Sale & Online Invoicing" },
     { name: "2Checkout (Verifone)", cat: "payments", speed: "Weekly", method: "USD / EUR / USDT", highlight: "Global Merchant Tax Clearing" },
     { name: "Authorize.Net", cat: "payments", speed: "Daily", method: "USD Direct Deposit", highlight: "Traditional High-Volume Merchant" },
@@ -92,7 +92,7 @@ export default function S4HEL_PlatformsDirectoryPage() {
     { name: "WorldFirst Foreign Exchange", cat: "payments", speed: "Same-Day", method: "USD / CNH / EUR", highlight: "Import / Export Sourcing Settlement" },
 
     // Global Payroll & Contractors
-    { name: "Deel Global Payroll", cat: "payroll", speed: "< 15 Mins", method: "ACH / USDT", highlight: "Contractor Invoice Instant Cashout" },
+    { name: "Deel Global Payroll", cat: "payroll", speed: "< 15 Mins", method: "ACH / USDT", highlight: "Contractor Invoice Direct Settlement" },
     { name: "Remote.com", cat: "payroll", speed: "Same-Day", method: "Direct Deposit", highlight: "Zero Intermediary Deductions" },
     { name: "OysterHR", cat: "payroll", speed: "24 Hours", method: "USD / EUR", highlight: "Global Employment Salary Clearing" },
     { name: "Rippling International", cat: "payroll", speed: "Same-Day", method: "USD ACH", highlight: "Direct Corporate Benefit & Pay Sweep" },
@@ -102,9 +102,9 @@ export default function S4HEL_PlatformsDirectoryPage() {
     // Creator Economy & Streaming
     { name: "YouTube Partner Program", cat: "creators", speed: "Monthly Direct", method: "USD ACH", highlight: "Google AdSense US ACH Clearing" },
     { name: "Twitch Creator Payouts", cat: "creators", speed: "Net-15", method: "USD ACH / Wire", highlight: "Sub & Bit Revenue Direct Settlement" },
-    { name: "Kick Streaming", cat: "creators", speed: "Instant / Daily", method: "USDT / USD", highlight: "95/5 Creator Split Immediate Cashout" },
+    { name: "Kick Streaming", cat: "creators", speed: "Instant / Daily", method: "USDT / USD", highlight: "95/5 Creator Split Direct Settlement" },
     { name: "TikTok Creator Rewards", cat: "creators", speed: "Monthly", method: "USD / USDT", highlight: "US & European Fund Withdrawal" },
-    { name: "Meta / Facebook & Instagram", cat: "creators", speed: "Monthly", method: "ACH Direct", highlight: "Reels & Performance Bonus Cashout" },
+    { name: "Meta / Facebook & Instagram", cat: "creators", speed: "Monthly", method: "ACH Direct", highlight: "Reels & Performance Bonus Direct Deposit" },
     { name: "Patreon Creator Platform", cat: "creators", speed: "Instant Sweep", method: "Stripe / PayPal", highlight: "Membership Monthly Revenue" },
     { name: "Substack Newsletter Payouts", cat: "creators", speed: "Rolling Daily", method: "Stripe Treasury", highlight: "Paid Subscriber Direct Deposits" },
     { name: "OnlyFans & Fansly Creators", cat: "creators", speed: "Daily", method: "Direct Bank / USDT", highlight: "Confidential High-Volume Clearance" },
@@ -112,7 +112,7 @@ export default function S4HEL_PlatformsDirectoryPage() {
 
     // Stock Media & Creative Assets
     { name: "Adobe Stock Contributor", cat: "stock", speed: "Instant", method: "PayPal / Payoneer", highlight: "Direct Royalties Conversion" },
-    { name: "Shutterstock", cat: "stock", speed: "Monthly", method: "ACH / USDT", highlight: "Stock Footage & Image Cashout" },
+    { name: "Shutterstock", cat: "stock", speed: "Monthly", method: "ACH / USDT", highlight: "Stock Footage & Image Royalties" },
     { name: "Getty Images & iStock", cat: "stock", speed: "Monthly", method: "USD Wire", highlight: "Editorial & Commercial Licensing" },
     { name: "Freepik Contributor", cat: "stock", speed: "Monthly", method: "EUR / USD", highlight: "Vector & Graphic Asset Clearing" },
     { name: "Envato Elements & ThemeForest", cat: "stock", speed: "Monthly", method: "USD Direct", highlight: "Web Templates & Code Royalties" },
@@ -131,7 +131,7 @@ export default function S4HEL_PlatformsDirectoryPage() {
     { name: "Udemy Instructor Payouts", cat: "education", speed: "Monthly", method: "Payoneer / PayPal", highlight: "Global Course Sales Sweep" },
     { name: "Teachable & Thinkific", cat: "education", speed: "Instant / Daily", method: "Stripe Backed", highlight: "Academy Student Tuition Revenue" },
     { name: "Skillshare Teacher", cat: "education", speed: "Monthly", method: "Direct ACH", highlight: "Watch-Time Royalty Clearance" },
-    { name: "Preply & Cambly Tutors", cat: "education", speed: "Weekly", method: "Wise / USDT", highlight: "Online Language Tutoring Cashout" },
+    { name: "Preply & Cambly Tutors", cat: "education", speed: "Weekly", method: "Wise / Bank", highlight: "Online Language Tutoring Disbursements" },
     { name: "Coursera Partner Consortium", cat: "education", speed: "Quarterly", method: "Corporate Wire", highlight: "Institutional Course Revenue" },
 
     // Hospitality & Mobility
@@ -152,17 +152,17 @@ export default function S4HEL_PlatformsDirectoryPage() {
     { name: "CJ Affiliate (Commission Junction)", cat: "affiliate", speed: "Monthly", method: "USD Wire", highlight: "Enterprise Brand Affiliate Payouts" },
     { name: "ShareASale & Awin Group", cat: "affiliate", speed: "Monthly", method: "Direct ACH", highlight: "Retail Publisher Revenue Sweep" },
     { name: "Impact.com Partnership Cloud", cat: "affiliate", speed: "Monthly", method: "USD / EUR", highlight: "SaaS & Influencer Partnership Pay" },
-    { name: "Digistore24 International", cat: "affiliate", speed: "Weekly", method: "SEPA / ACH", highlight: "Automated Software Affiliate Cashout" },
+    { name: "Digistore24 International", cat: "affiliate", speed: "Weekly", method: "SEPA / ACH", highlight: "Automated Software Affiliate Payouts" },
 
     // Crypto Exchanges & Web3
     { name: "Binance Institutional OTC", cat: "crypto", speed: "< 10 Mins", method: "USDT / SEPA", highlight: "High-Volume Fiat-to-Crypto Clearing" },
     { name: "Coinbase Prime & Retail", cat: "crypto", speed: "Instant", method: "Fedwire / ACH", highlight: "US Regulated Crypto Liquidity" },
     { name: "Kraken Exchange", cat: "crypto", speed: "Same-Day", method: "EUR SEPA / USD", highlight: "Tier-1 Fiat Off-Ramp" },
     { name: "OKX & Bybit Liquidity", cat: "crypto", speed: "Instant", method: "USDT / Local Wire", highlight: "P2P & OTC Institutional Settlement" },
-    { name: "OpenSea & Magic Eden NFT", cat: "crypto", speed: "Instant", method: "ETH / SOL / USDC", highlight: "Digital Collectibles Cashout" },
+    { name: "OpenSea & Magic Eden NFT", cat: "crypto", speed: "Instant", method: "ETH / SOL / USDC", highlight: "Digital Collectibles Settlements" },
 
     // Microtasks & User Testing
-    { name: "UserTesting.com Platform", cat: "microtasks", speed: "7 Days", method: "PayPal / USDT", highlight: "UX Audit Reward Cashout" },
+    { name: "UserTesting.com Platform", cat: "microtasks", speed: "7 Days", method: "PayPal / Bank", highlight: "UX Audit Reward Disbursements" },
     { name: "Appen & Remotasks AI Data", cat: "microtasks", speed: "Weekly", method: "USD / Local Bank", highlight: "AI Model Annotation Earnings" },
     { name: "Amazon Mechanical Turk (MTurk)", cat: "microtasks", speed: "Daily", method: "US Bank ACH", highlight: "Micro-task USD Direct Deposit" },
     { name: "Prolific Academic Studies", cat: "microtasks", speed: "Instant", method: "GBP / USD", highlight: "Behavioral Research Study Payments" },
@@ -193,18 +193,18 @@ export default function S4HEL_PlatformsDirectoryPage() {
         {/* 1. HERO */}
         <section className="text-center max-w-5xl mx-auto space-y-6">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-[#FF7A00]/40 bg-[#FF7A00]/10 text-[#FF7A00] text-[10px] sm:text-xs font-mono uppercase tracking-[0.3em]">
-            <Banknote size={13} className="animate-pulse" /> UNIVERSAL CASHOUT MATRIX • 400+ PLATFORMS
+            <Globe size={13} className="animate-pulse" /> GLOBAL PLATFORM COMPATIBILITY MATRIX • 400+ PLATFORMS
           </div>
 
           <h1 className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-black text-white uppercase tracking-tighter italic leading-none">
             GLOBAL PLATFORM <br />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#FF7A00] via-orange-400 to-amber-300 not-italic">
-              CASHOUT DIRECTORY
+              COMPATIBILITY DIRECTORY
             </span>
           </h1>
 
           <p className="text-base sm:text-lg text-slate-300 font-medium leading-relaxed max-w-4xl mx-auto">
-            From Upwork and Amazon to TikTok Shop, Stripe, Deel, and Steam — S4HEL LLC provides non-resident founders with compliant US and European corporate bank accounts (including our partner banking rails at <a href="https://safipay.net/" target="_blank" rel="noopener noreferrer" className="text-[#FF7A00] underline font-bold">SafiPay</a>) to withdraw revenues from over 400 worldwide platforms into stablecoins (USDT/USDC) or local fiat in under 15 minutes.
+            From Upwork and Amazon to TikTok Shop, Stripe, Deel, and Steam — S4HEL LLC and Sarwari Trade LLC provide non-resident founders with compliant US LLC and UK LTD corporate registrations, federal EIN tax IDs, and dedicated business banking infrastructure (including our partner banking rails at <a href="https://safipay.net/" target="_blank" rel="noopener noreferrer" className="text-[#FF7A00] underline font-bold">SafiPay</a>) to operate and receive revenues from over 400 worldwide platforms.
           </p>
 
           {/* Search Box */}
@@ -229,7 +229,7 @@ export default function S4HEL_PlatformsDirectoryPage() {
             </div>
             <div className="text-left pt-2 text-[11px] text-slate-400 flex items-center justify-between">
               <span>Showing {filtered.length} matching platforms</span>
-              <span className="text-[#FF7A00] font-mono">100% Guaranteed Anti-Freeze Protection</span>
+              <span className="text-[#FF7A00] font-mono">100% Compliant Corporate Nexus</span>
             </div>
           </div>
         </section>
@@ -290,10 +290,10 @@ export default function S4HEL_PlatformsDirectoryPage() {
                   href="/en/contact"
                   className="text-xs font-bold text-[#FF7A00] hover:text-white flex items-center gap-1 transition-colors"
                 >
-                  Setup Cashout Pipeline <ArrowUpRight size={13} />
+                  Connect Platform Via LLC/LTD <ArrowUpRight size={13} />
                 </Link>
                 <span className="text-[10px] text-emerald-400 font-mono flex items-center gap-1">
-                  <CheckCircle size={10} /> Active
+                  <CheckCircle size={10} /> Supported
                 </span>
               </div>
             </div>
@@ -314,7 +314,7 @@ export default function S4HEL_PlatformsDirectoryPage() {
                 Pre-Verified Platform &amp; Merchant Accounts
               </h2>
               <p className="text-xs sm:text-sm text-slate-300 leading-relaxed text-justify">
-                Don&apos;t want to wait weeks for identity vetting and corporate utility bills? S4HEL LLC provides turnkey, fully approved accounts backed by Montana LLC entities and our partner banking gateway at SafiPay:
+                Don&apos;t want to wait weeks for identity vetting and corporate utility bills? S4HEL LLC and Sarwari Trade LLC provide turnkey, fully approved accounts backed by Montana LLC entities and our partner banking gateway at SafiPay:
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
                 <div className="p-3.5 rounded-2xl bg-white/5 border border-white/5 flex items-center gap-2">
@@ -341,10 +341,10 @@ export default function S4HEL_PlatformsDirectoryPage() {
                 MONTANA DESK CLEARING
               </div>
               <h4 className="text-white font-bold text-sm uppercase">
-                Speak With Sahel Salem (CEO)
+                Executive Leadership Desk
               </h4>
               <p className="text-xs text-slate-400">
-                Direct consultation for institutional cash-out pipelines and verified platform accounts.
+                Direct consultation with Sahel Salem &amp; Nik Mohammad Sarwari for corporate formation and platform compliance.
               </p>
               <Link
                 href="/en/contact"

@@ -170,7 +170,7 @@ export default function Header() {
               )}
             </div>
 
-            {/* 3. 400+ CASHOUT PLATFORMS (DROPDOWN) */}
+            {/* 3. 400+ SUPPORTED PLATFORMS (DROPDOWN) */}
             <div
               className="relative"
               onMouseEnter={() => handleMouseEnter("platforms")}
@@ -181,21 +181,21 @@ export default function Header() {
                   activeDropdown === "platforms" ? "text-[#FF7A00] bg-white/5" : "text-slate-200 hover:text-[#FF7A00]"
                 }`}
               >
-                <span>400+ Platforms</span>
+                <span>Supported Platforms</span>
                 <ChevronDown size={13} className={`transition-transform duration-200 ${activeDropdown === "platforms" ? "rotate-180" : ""}`} />
               </button>
 
               {activeDropdown === "platforms" && (
                 <div className="absolute top-full left-0 mt-2 w-80 rounded-3xl bg-[#081B30]/98 border border-[#FF7A00]/30 shadow-[0_20px_50px_rgba(0,0,0,0.85)] p-2.5 space-y-1 backdrop-blur-2xl animate-in fade-in zoom-in-95 duration-150">
                   <div className="px-3 py-1.5 text-[9px] font-mono font-bold text-[#FF7A00] uppercase tracking-wider border-b border-white/5">
-                    Universal Cashout Hub
+                    Global Platforms Directory
                   </div>
                   <Link
                     href="/en/platforms"
                     onClick={closeDropdown}
                     className="flex items-start gap-2.5 p-2 rounded-2xl hover:bg-white/5 text-slate-200 hover:text-white transition-colors"
                   >
-                    <Banknote size={16} className="text-[#FF7A00] shrink-0 mt-0.5" />
+                    <Building2 size={16} className="text-[#FF7A00] shrink-0 mt-0.5" />
                     <div>
                       <div className="text-xs font-bold">All 400+ Platforms Directory</div>
                       <div className="text-[10px] text-slate-400">Search &amp; filter across 14 global sectors</div>
@@ -209,7 +209,7 @@ export default function Header() {
                     <Zap size={16} className="text-[#FF7A00] shrink-0 mt-0.5" />
                     <div>
                       <div className="text-xs font-bold">Freelance &amp; Remote Work</div>
-                      <div className="text-[10px] text-slate-400">Upwork, Fiverr, Deel &amp; Toptal cashout</div>
+                      <div className="text-[10px] text-slate-400">Upwork, Fiverr, Deel &amp; Toptal integration</div>
                     </div>
                   </Link>
                   <Link
@@ -233,7 +233,7 @@ export default function Header() {
               onClick={closeDropdown}
               className="px-3 py-1.5 text-[11px] font-bold uppercase tracking-wider text-slate-200 hover:text-[#FF7A00] transition-colors rounded-full hover:bg-white/5"
             >
-              About &amp; CEO
+              About &amp; Team
             </Link>
 
             {/* 5. OUR ECOSYSTEM (7 PLATFORMS IN DROPDOWN) */}
@@ -486,7 +486,7 @@ export default function Header() {
             onClick={() => setIsMobileMenuOpen(false)}
             className="p-3 rounded-2xl bg-white/5 text-white hover:text-[#FF7A00]"
           >
-            400+ Platforms Cash-Out
+            Supported Global Platforms
           </Link>
 
           <Link
@@ -616,7 +616,7 @@ export default function Header() {
             onClick={() => setIsMobileMenuOpen(false)}
             className="p-3 rounded-2xl bg-white/5 text-white hover:text-[#FF7A00] mt-2"
           >
-            About &amp; Sahel Salem (CEO)
+            About &amp; Executive Team
           </Link>
 
           <Link

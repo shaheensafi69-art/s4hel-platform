@@ -133,9 +133,9 @@ export default function S4HEL_ServicesPage() {
       link: "/en/platforms",
     },
     {
-      title: "Universal 400+ Platform Cashout & Escrow",
-      desc: "Instant automated revenue withdrawal pipelines from Upwork, Amazon Seller Central, Stripe, PayPal, and TikTok Shop into stablecoins or local wire.",
-      icon: <Zap className="text-[#FF7A00]" size={24} />,
+      title: "UK LTD & International Trade Solutions",
+      desc: "Comprehensive UK Companies House registration, corporate registered office address, VAT guidance, and cross-border trade structuring powered by Sarwari Trade LLC.",
+      icon: <Globe className="text-[#FF7A00]" size={24} />,
       link: "/en/platforms",
     },
     {
@@ -179,7 +179,7 @@ export default function S4HEL_ServicesPage() {
           </h1>
 
           <p className="text-base sm:text-lg text-slate-300 font-medium leading-relaxed max-w-4xl mx-auto">
-            From our corporate headquarters in Kalispell, Montana, S4HEL LLC engineers end-to-end corporate infrastructures for founders worldwide. Register entities, open bank accounts via SafiPay, cash out 400+ platform revenues, enroll in Safi Academy, and scale institutional financial capabilities.
+            From our corporate headquarters in Kalispell, Montana, S4HEL LLC in partnership with Sarwari Trade LLC engineers end-to-end corporate infrastructures for founders worldwide. Register US LLC and UK LTD entities, establish corporate bank accounts via SafiPay, enroll in Safi Academy, and scale international commercial capabilities.
           </p>
         </section>
 

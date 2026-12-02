@@ -30,6 +30,12 @@ export default function EliteContactPage() {
       link: "mailto:sahel@s4hel.com"
     },
     {
+      label: "Corporate Operations (Nik Mohammad Sarwari)",
+      value: "Sarwari Trade LLC • shernoor437@gmail.com",
+      icon: <Mail size={24} />,
+      link: "mailto:shernoor437@gmail.com"
+    },
+    {
       label: "Global Operations & Phone Desk",
       value: "contact@s4hel.com • +1 406 316 0317",
       icon: <Phone size={24} />,
@@ -113,12 +119,12 @@ export default function EliteContactPage() {
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#FF7A00] via-orange-400 to-amber-300 not-italic">S4HEL LLC</span>
           </h1>
           <p className="text-sm sm:text-base text-slate-300 max-w-3xl leading-relaxed">
-            Reach out directly to Sahel Salem (CEO) and our Montana corporate desk for US LLC formations, 400+ platform cashout routes, SafiPay banking integration, or FinCEN regulatory compliance inquiries.
+            Reach out directly to Sahel Salem (CEO), Nik Mohammad Sarwari (Director of Corporate Operations, Sarwari Trade LLC), and our Montana corporate desk for US LLC &amp; UK LTD company formations, registered agent representation, SafiPay banking integrations, or FinCEN regulatory compliance inquiries.
           </p>
         </div>
 
         {/* CONTACT INFO GRID */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {contactInfo.map((info, i) => (
             <a
               key={i}
@@ -201,7 +207,7 @@ export default function EliteContactPage() {
                         className="w-full bg-[#07192F] border border-white/10 rounded-xl px-4 py-3 text-xs text-white focus:outline-none focus:border-[#FF7A00] transition-all cursor-pointer"
                       >
                         <option value="Montana LLC Formation & 0% Sales Tax">Montana LLC Formation &amp; 0% Sales Tax</option>
-                        <option value="400+ Platforms Cashout Clearance">400+ Platforms Cashout Clearance</option>
+                        <option value="UK LTD & International Trade Solutions">UK LTD &amp; International Trade Solutions</option>
                         <option value="FinCEN BOI & Regulatory Compliance">FinCEN BOI &amp; Regulatory Compliance</option>
                         <option value="SafiPay Banking Gateway Integration">SafiPay Banking Gateway Integration</option>
                         <option value="Safi Academy Educational Partnerships">Safi Academy Educational Partnerships</option>
@@ -214,7 +220,7 @@ export default function EliteContactPage() {
                   <div className="space-y-1.5">
                     <label className="text-[10px] font-mono tracking-widest uppercase text-slate-300 block">Detailed Request / Issue Parameters</label>
                     <textarea
-                      required rows={5} placeholder="Describe your corporate, cashout, or banking inquiry..." value={message}
+                      required rows={5} placeholder="Describe your corporate formation, trade, or banking inquiry..." value={message}
                       onChange={(e) => setMessage(e.target.value)}
                       className="w-full bg-[#07192F] border border-white/10 rounded-xl px-4 py-3 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-[#FF7A00] transition-all resize-none leading-relaxed"
                     />
@@ -265,7 +271,7 @@ export default function EliteContactPage() {
                 Direct WhatsApp <br /> Consultation
               </h2>
               <p className="text-xs text-slate-300 leading-relaxed">
-                Connect directly with Sahel Salem (CEO) on WhatsApp for fast response times on urgent Montana corporate formations, large-volume 400+ platform cashout requests, and SafiPay banking corridors.
+                Connect directly with Sahel Salem (CEO) and our executive team on WhatsApp for fast response times on urgent Montana corporate formations, UK LTD registrations, and SafiPay banking corridors.
               </p>
             </div>
 

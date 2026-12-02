@@ -66,7 +66,7 @@ export default function Footer() {
             </Link>
 
             <p className="text-slate-300 text-sm leading-relaxed max-w-lg">
-              S4HEL LLC is a multi-division international corporate enterprise headquartered in Kalispell, Montana. We engineer cross-border US &amp; UK corporate entities, universal cash-out gateways across 400+ platforms worldwide, and institutional treasury solutions across our global ecosystem.
+              S4HEL LLC in corporate partnership with Sarwari Trade LLC is an international corporate engineering enterprise headquartered in Kalispell, Montana. We engineer cross-border US &amp; UK corporate entities, Tier-1 business banking access, and global trade solutions across our ecosystem.
             </p>
 
             {/* Official Montana Address Card */}
@@ -75,6 +75,7 @@ export default function Footer() {
                 <MapPin size={16} className="text-[#FF7A00] shrink-0 mt-0.5" />
                 <div>
                   <div className="font-bold text-white">Registered Corporate Headquarters:</div>
+                  <div className="text-slate-200 font-mono text-[11px] font-semibold">S4HEL LLC &amp; Sarwari Trade LLC</div>
                   <div className="text-slate-300 font-mono text-[11px]">1001 S Main St Ste 500, Kalispell, MT 59901, Montana, USA</div>
                 </div>
               </div>
@@ -87,7 +88,7 @@ export default function Footer() {
                 <span>•</span>
                 <span className="flex items-center gap-1.5">
                   <Mail size={12} className="text-[#FF7A00]" />
-                  <a href="mailto:contact@s4hel.com" className="hover:text-white transition-colors">contact@s4hel.com</a>
+                  <a href="mailto:shernoor437@gmail.com" className="hover:text-white transition-colors">shernoor437@gmail.com</a>
                 </span>
               </div>
             </div>
@@ -100,7 +101,7 @@ export default function Footer() {
               Official Corporate Dispatch &amp; Bulletin
             </h4>
             <p className="text-slate-300 text-xs leading-relaxed max-w-md">
-              Subscribe for Montana corporate alerts, 400+ platform cash-out rate updates, Safi Academy courses, and international financial intelligence.
+              Subscribe for Montana corporate alerts, UK LTD updates, Safi Academy courses, and international corporate intelligence.
             </p>
 
             <form onSubmit={handleSubscribe} className="space-y-2 max-w-md">
@@ -165,18 +166,18 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* 2. 400+ Cashout Platforms */}
+          {/* 2. Global Business Platforms */}
           <div className="space-y-3">
             <h5 className="text-white font-black text-xs uppercase tracking-wider">
-              400+ Cash-Out Hub
+              Supported Platforms
             </h5>
             <ul className="space-y-2 text-xs text-slate-400">
               <li><Link href="/en/platforms" className="hover:text-[#FF7A00] transition-colors">Upwork &amp; Freelance Hubs</Link></li>
-              <li><Link href="/en/platforms" className="hover:text-[#FF7A00] transition-colors">Amazon Seller Central Clearing</Link></li>
-              <li><Link href="/en/platforms" className="hover:text-[#FF7A00] transition-colors">Stripe &amp; PayPal Anti-Freeze</Link></li>
-              <li><Link href="/en/platforms" className="hover:text-[#FF7A00] transition-colors">TikTok Shop US/UK Payouts</Link></li>
+              <li><Link href="/en/platforms" className="hover:text-[#FF7A00] transition-colors">Amazon Seller Central US/EU</Link></li>
+              <li><Link href="/en/platforms" className="hover:text-[#FF7A00] transition-colors">Stripe &amp; PayPal Business</Link></li>
+              <li><Link href="/en/platforms" className="hover:text-[#FF7A00] transition-colors">TikTok Shop US &amp; UK</Link></li>
               <li><Link href="/en/platforms" className="hover:text-[#FF7A00] transition-colors">Deel &amp; Remote Global Payroll</Link></li>
-              <li><Link href="/en/platforms" className="hover:text-[#FF7A00] transition-colors">All 400+ Categories Directory</Link></li>
+              <li><Link href="/en/platforms" className="hover:text-[#FF7A00] transition-colors">All 400+ Supported Platforms</Link></li>
             </ul>
           </div>
 
@@ -190,7 +191,7 @@ export default function Footer() {
               <li><Link href="/en/services" className="hover:text-[#FF7A00] transition-colors font-medium">Relay Financial Multi-Account</Link></li>
               <li><a href="https://safipay.net/" target="_blank" rel="noopener noreferrer" className="hover:text-[#FF7A00] transition-colors font-medium">SafiPay SEPA &amp; IBAN Rails</a></li>
               <li><Link href="/en/services" className="hover:text-[#FF7A00] transition-colors font-medium">FinCEN BOI Compliance Desk</Link></li>
-              <li><Link href="/en/platforms" className="hover:text-[#FF7A00] transition-colors font-medium">USDT / USDC Fast Off-Ramp</Link></li>
+              <li><Link href="/en/services" className="hover:text-[#FF7A00] transition-colors font-medium">Wise Business Integration</Link></li>
               <li><Link href="/en/services" className="hover:text-[#FF7A00] transition-colors font-medium">Multi-Currency Global Treasury</Link></li>
             </ul>
           </div>
@@ -249,11 +250,12 @@ export default function Footer() {
           {/* 5. Company & Legal */}
           <div className="space-y-3">
             <h5 className="text-white font-black text-xs uppercase tracking-wider">
-              Company &amp; Legal
+              Company &amp; Team
             </h5>
             <ul className="space-y-2 text-xs text-slate-400">
-              <li><Link href="/en/about" className="hover:text-[#FF7A00] transition-colors">About S4HEL LLC</Link></li>
+              <li><Link href="/en/about" className="hover:text-[#FF7A00] transition-colors">About S4HEL &amp; Sarwari Trade</Link></li>
               <li><Link href="/en/about#founder" className="hover:text-[#FF7A00] transition-colors">Sahel Salem (CEO)</Link></li>
+              <li><Link href="/en/about#sarwari" className="hover:text-[#FF7A00] transition-colors">Nik Mohammad Sarwari (Director)</Link></li>
               <li><Link href="/en/articles" className="hover:text-[#FF7A00] transition-colors">Articles &amp; 50-State Guides</Link></li>
               <li><Link href="/en/contact" className="hover:text-[#FF7A00] transition-colors">Contact Montana Desk</Link></li>
               <li><Link href="/en/privacy" className="hover:text-[#FF7A00] transition-colors">Privacy Policy</Link></li>
@@ -266,7 +268,7 @@ export default function Footer() {
         {/* BOTTOM ROW: COPYRIGHT */}
         <div className="pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-[10px] text-slate-400 font-mono">
           <div>
-            © {currentYear} S4HEL LLC (S4hel Company). Registered in Montana, USA. 1001 S Main St Ste 500, Kalispell, MT 59901.
+            © {currentYear} S4HEL LLC &amp; Sarwari Trade LLC. Registered in Montana, USA. 1001 S Main St Ste 500, Kalispell, MT 59901.
           </div>
 
           <div className="flex items-center gap-6">
